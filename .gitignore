@@ -24,3 +24,9 @@ vite.config.ts.timestamp-*
 
 # Claude
 .claude
+
+# Wrapped (personal data + generated images)
+/wrapped-out
+/scripts/wrapped/*.csv
+/scripts/wrapped/photos/
+/scripts/wrapped/music/
