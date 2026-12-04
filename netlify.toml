@@ -3,6 +3,7 @@
   publish = "build"
 
 [build.environment]
+  NODE_VERSION = "26"
   PUBLIC_HONEYBADGER_API_KEY = "hbp_3Qw5xkDPS6kaP6PTKSBynEsW3FTY202yJFGy"
 
 [[redirects]]
