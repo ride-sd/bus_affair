@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Encounter, EncounterType } from '$lib/models/types';
+	import type { Encounter, EncounterType } from '#lib/models/types.ts';
 	import EncounterCard from './EncounterCard.svelte';
 
 	interface Props {

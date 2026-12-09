@@ -1,6 +1,6 @@
-import type { GeoLocation, Encounter, EncounterService, EncounterType } from '$lib/models/types';
-import { createEncounterService } from '$lib/services/encounter-service';
-import { lookupBusModel } from '$lib/services/bus-lookup.svelte';
+import type { GeoLocation, Encounter, EncounterService, EncounterType } from '#lib/models/types.ts';
+import { createEncounterService } from '#lib/services/encounter-service.ts';
+import { lookupBusModel } from '#lib/services/bus-lookup.svelte.ts';
 
 const OUTBOX_KEY = 'bus-affair-outbox';
 

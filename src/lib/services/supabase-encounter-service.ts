@@ -1,5 +1,5 @@
-import { supabase } from '$lib/supabase';
-import type { BusModel, GeoLocation, Encounter, EncounterService, EncounterType } from '$lib/models/types';
+import { supabase } from '#lib/supabase.ts';
+import type { BusModel, GeoLocation, Encounter, EncounterService, EncounterType } from '#lib/models/types.ts';
 
 interface EncounterRow {
 	id: string;

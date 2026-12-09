@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Encounter, EncounterType } from '$lib/models/types';
-	import { mtsLines } from '$lib/data/mts-lines.svelte';
+	import type { Encounter, EncounterType } from '#lib/models/types.ts';
+	import { mtsLines } from '#lib/data/mts-lines.svelte.ts';
 	import BusModelBadge from './BusModelBadge.svelte';
 
 	interface Props {

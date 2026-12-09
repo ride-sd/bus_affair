@@ -1,4 +1,4 @@
-import type { GeoLocation } from '$lib/models/types';
+import type { GeoLocation } from '#lib/models/types.ts';
 
 let permissionState: PermissionState = 'prompt';
 

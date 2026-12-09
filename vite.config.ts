@@ -10,7 +10,6 @@ const revision = process.env.COMMIT_REF ?? 'development';
 
 export default defineConfig({
 	plugins: [tailwindcss(), sveltekit({
-			alias: { $lib: 'src/lib' },
 			adapter: adapter({
 				fallback: 'index.html'
 			}),
