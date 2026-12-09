@@ -2,9 +2,9 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { supabase } from '$lib/supabase';
-	import { authStore } from '$lib/stores/auth-store.svelte';
-	import { FEATURE_FLAGS, type FeatureFlags } from '$lib/feature-flags';
+	import { supabase } from '#lib/supabase.ts';
+	import { authStore } from '#lib/stores/auth-store.svelte.ts';
+	import { FEATURE_FLAGS, type FeatureFlags } from '#lib/feature-flags.ts';
 
 	const userId = $derived(page.params.id);
 

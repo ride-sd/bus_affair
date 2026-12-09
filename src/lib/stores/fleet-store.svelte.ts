@@ -1,7 +1,7 @@
-import { supabase } from '$lib/supabase';
-import { setFleetData } from '$lib/services/bus-lookup.svelte';
-import { setMtsLines } from '$lib/data/mts-lines.svelte';
-import type { FleetEntry, FuelType } from '$lib/models/types';
+import { supabase } from '#lib/supabase.ts';
+import { setFleetData } from '#lib/services/bus-lookup.svelte.ts';
+import { setMtsLines } from '#lib/data/mts-lines.svelte.ts';
+import type { FleetEntry, FuelType } from '#lib/models/types.ts';
 
 let loading = $state(true);
 

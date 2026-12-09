@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { EncounterType } from '$lib/models/types';
+	import type { EncounterType } from '#lib/models/types.ts';
 	import { onMount } from 'svelte';
-	import BusNumberInput from '$lib/components/BusNumberInput.svelte';
-	import EncounterList from '$lib/components/EncounterList.svelte';
-	import { encounterStore } from '$lib/stores/encounter-store.svelte';
-	import { getCurrentLocation, requestLocationPermission } from '$lib/services/geolocation';
+	import BusNumberInput from '#lib/components/BusNumberInput.svelte';
+	import EncounterList from '#lib/components/EncounterList.svelte';
+	import { encounterStore } from '#lib/stores/encounter-store.svelte.ts';
+	import { getCurrentLocation, requestLocationPermission } from '#lib/services/geolocation.ts';
 
 	onMount(() => {
 		encounterStore.load();

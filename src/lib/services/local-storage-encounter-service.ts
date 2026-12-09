@@ -1,4 +1,4 @@
-import type { GeoLocation, Encounter, EncounterService, EncounterType } from '$lib/models/types';
+import type { GeoLocation, Encounter, EncounterService, EncounterType } from '#lib/models/types.ts';
 import { lookupBusModel } from './bus-lookup.svelte';
 
 const STORAGE_KEY = 'bus-affair-trips';

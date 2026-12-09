@@ -3,11 +3,11 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
-	import AppShell from '$lib/components/AppShell.svelte';
-	import { authStore } from '$lib/stores/auth-store.svelte';
-	import { encounterStore } from '$lib/stores/encounter-store.svelte';
-	import { fleetStore } from '$lib/stores/fleet-store.svelte';
-	import { themeStore } from '$lib/stores/theme-store.svelte';
+	import AppShell from '#lib/components/AppShell.svelte';
+	import { authStore } from '#lib/stores/auth-store.svelte.ts';
+	import { encounterStore } from '#lib/stores/encounter-store.svelte.ts';
+	import { fleetStore } from '#lib/stores/fleet-store.svelte.ts';
+	import { themeStore } from '#lib/stores/theme-store.svelte.ts';
 
 	let { children } = $props();
 

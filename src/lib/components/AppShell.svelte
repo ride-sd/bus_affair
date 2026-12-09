@@ -2,7 +2,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import type { Snippet } from 'svelte';
-	import { authStore } from '$lib/stores/auth-store.svelte';
+	import { authStore } from '#lib/stores/auth-store.svelte.ts';
 
 	interface Props {
 		children: Snippet;

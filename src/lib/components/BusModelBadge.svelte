@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { BusModel } from '$lib/models/types';
+	import type { BusModel } from '#lib/models/types.ts';
 
 	interface Props {
 		model: BusModel | null;
