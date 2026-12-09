@@ -1,6 +1,6 @@
 import Honeybadger from '@honeybadger-io/js';
-import { PUBLIC_HONEYBADGER_API_KEY, PUBLIC_HONEYBADGER_ENVIRONMENT } from '$env/static/public';
-import type { HandleClientError } from '@sveltejs/kit';
+import { PUBLIC_HONEYBADGER_API_KEY, PUBLIC_HONEYBADGER_ENVIRONMENT } from '$app/env/public';
+import type { HandleClientError } from '@sveltejs/kit/hooks';
 
 Honeybadger.configure({
 	apiKey: PUBLIC_HONEYBADGER_API_KEY,
