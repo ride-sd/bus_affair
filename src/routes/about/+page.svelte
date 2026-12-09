@@ -233,22 +233,28 @@
 			<p class="text-base-content/70">Choose your preferred color scheme.</p>
 			<div class="join mt-2">
 				<button
-					class="btn join-item btn-sm flex-1"
-					class:btn-active={themeStore.theme === 'light'}
+					class="btn join-item btn-sm flex-1 border-primary"
+					class:btn-primary={themeStore.theme === 'light'}
+					class:btn-outline={themeStore.theme !== 'light'}
+					aria-pressed={themeStore.theme === 'light'}
 					onclick={() => themeStore.set('light')}
 				>
 					Light
 				</button>
 				<button
-					class="btn join-item btn-sm flex-1"
-					class:btn-active={themeStore.theme === 'dark'}
+					class="btn join-item btn-sm flex-1 border-primary"
+					class:btn-primary={themeStore.theme === 'dark'}
+					class:btn-outline={themeStore.theme !== 'dark'}
+					aria-pressed={themeStore.theme === 'dark'}
 					onclick={() => themeStore.set('dark')}
 				>
 					Dark
 				</button>
 				<button
-					class="btn join-item btn-sm flex-1"
-					class:btn-active={themeStore.theme === 'system'}
+					class="btn join-item btn-sm flex-1 border-primary"
+					class:btn-primary={themeStore.theme === 'system'}
+					class:btn-outline={themeStore.theme !== 'system'}
+					aria-pressed={themeStore.theme === 'system'}
 					onclick={() => themeStore.set('system')}
 				>
 					System
