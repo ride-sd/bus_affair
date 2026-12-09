@@ -1,2 +1,56 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+@plugin "daisyui/theme" {
+	name: "pink";
+	default: false;
+	prefersdark: false;
+	color-scheme: light;
+	--color-base-100: oklch(97% 0.02 350);
+	--color-base-200: oklch(93% 0.05 350);
+	--color-base-300: oklch(88% 0.08 350);
+	--color-base-content: oklch(30% 0.1 350);
+	--color-primary: oklch(62% 0.25 350);
+	--color-primary-content: oklch(98% 0.01 350);
+	--color-secondary: oklch(72% 0.18 330);
+	--color-secondary-content: oklch(20% 0.05 330);
+	--color-accent: oklch(78% 0.15 10);
+	--color-accent-content: oklch(20% 0.05 10);
+	--color-neutral: oklch(40% 0.12 350);
+	--color-neutral-content: oklch(97% 0.02 350);
+	--color-info: oklch(70% 0.12 240);
+	--color-info-content: oklch(20% 0.05 240);
+	--color-success: oklch(70% 0.15 160);
+	--color-success-content: oklch(20% 0.05 160);
+	--color-warning: oklch(82% 0.15 85);
+	--color-warning-content: oklch(25% 0.07 85);
+	--color-error: oklch(60% 0.22 25);
+	--color-error-content: oklch(98% 0.01 25);
+}
+
+@plugin "daisyui/theme" {
+	name: "pink-dark";
+	default: false;
+	prefersdark: false;
+	color-scheme: dark;
+	--color-base-100: oklch(22% 0.05 345);
+	--color-base-200: oklch(18% 0.05 345);
+	--color-base-300: oklch(14% 0.05 345);
+	--color-base-content: oklch(93% 0.04 350);
+	--color-primary: oklch(70% 0.23 350);
+	--color-primary-content: oklch(15% 0.05 350);
+	--color-secondary: oklch(65% 0.2 325);
+	--color-secondary-content: oklch(97% 0.01 325);
+	--color-accent: oklch(75% 0.16 10);
+	--color-accent-content: oklch(20% 0.05 10);
+	--color-neutral: oklch(30% 0.08 350);
+	--color-neutral-content: oklch(93% 0.04 350);
+	--color-info: oklch(72% 0.12 240);
+	--color-info-content: oklch(20% 0.05 240);
+	--color-success: oklch(72% 0.15 160);
+	--color-success-content: oklch(20% 0.05 160);
+	--color-warning: oklch(82% 0.15 85);
+	--color-warning-content: oklch(25% 0.07 85);
+	--color-error: oklch(65% 0.22 25);
+	--color-error-content: oklch(15% 0.05 25);
+}
