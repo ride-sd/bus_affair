@@ -74,13 +74,13 @@
 					</label>
 					<div class="join">
 						<button
-							class="btn btn-sm join-item {editType === 'seen' ? 'btn-active' : ''}"
+							class="btn btn-sm join-item {editType === 'seen' ? 'btn-primary' : 'btn-outline border-primary'}"
 							onclick={() => (editType = 'seen')}
 						>
 							Seen
 						</button>
 						<button
-							class="btn btn-sm join-item {editType === 'boarded' ? 'btn-active' : ''}"
+							class="btn btn-sm join-item {editType === 'boarded' ? 'btn-primary' : 'btn-outline border-primary'}"
 							onclick={() => (editType = 'boarded')}
 						>
 							Boarded

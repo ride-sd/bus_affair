@@ -92,15 +92,19 @@
 	<!-- Encounter type toggle -->
 	<div class="join max-w-xs w-full">
 		<button
-			class="join-item btn btn-sm flex-1"
-			class:btn-active={encounterType === 'boarded'}
+			class="join-item btn btn-sm flex-1 border-primary"
+			class:btn-primary={encounterType === 'boarded'}
+			class:btn-outline={encounterType !== 'boarded'}
+			aria-pressed={encounterType === 'boarded'}
 			onclick={() => (encounterType = 'boarded')}
 		>
 			Boarded
 		</button>
 		<button
-			class="join-item btn btn-sm flex-1"
-			class:btn-active={encounterType === 'seen'}
+			class="join-item btn btn-sm flex-1 border-primary"
+			class:btn-primary={encounterType === 'seen'}
+			class:btn-outline={encounterType !== 'seen'}
+			aria-pressed={encounterType === 'seen'}
 			onclick={() => (encounterType = 'seen')}
 		>
 			Seen
