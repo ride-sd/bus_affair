@@ -122,6 +122,10 @@
 									<span class="badge badge-warning badge-sm ml-2">pending</span>
 								{/if}
 							</div>
+							<div class="flex gap-2">
+							<a href="/admin/users/{u.id}/features" class="btn btn-outline btn-sm">
+								Feature Flags
+							</a>
 							<button
 								class="btn btn-outline btn-sm"
 								onclick={() => {
@@ -131,6 +135,7 @@
 							>
 								Reset Password
 							</button>
+							</div>
 						</div>
 						{#if resetPasswordUserId === u.id}
 							<div class="mt-2 flex gap-2">

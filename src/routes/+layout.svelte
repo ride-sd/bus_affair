@@ -24,6 +24,8 @@
 	$effect(() => {
 		if (authStore.loading) return;
 
+		themeStore.setVariant(authStore.hasFeature('pink_mode') ? 'pink' : null);
+
 		const path = page.url.pathname;
 		const onAuthPage = path.startsWith('/auth/');
 

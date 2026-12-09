@@ -1,11 +1,13 @@
 import type { User } from '@supabase/supabase-js';
 import { supabase } from '#lib/supabase.ts';
+import type { FeatureFlags } from '#lib/feature-flags.ts';
 
 export interface Profile {
 	id: string;
 	nickname: string;
 	approved: boolean;
 	is_admin: boolean;
+	feature_flags: FeatureFlags;
 }
 
 let user = $state<User | null>(null);
@@ -15,7 +17,7 @@ let loading = $state(true);
 async function fetchProfile(userId: string): Promise<Profile | null> {
 	const { data, error } = await supabase
 		.from('profiles')
-		.select('id, nickname, approved, is_admin')
+		.select('id, nickname, approved, is_admin, feature_flags')
 		.eq('id', userId)
 		.maybeSingle();
 
@@ -35,6 +37,10 @@ export const authStore = {
 	},
 	get loading() {
 		return loading;
+	},
+
+	hasFeature(key: string): boolean {
+		return profile?.feature_flags?.[key] === true;
 	},
 
 	async init() {
