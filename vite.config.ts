@@ -1,6 +1,7 @@
 import { sveltekit } from '@sveltejs/kit/vite';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitest/config';
+import adapter from '@sveltejs/adapter-static';
 import HoneybadgerSourceMapPlugin from '@honeybadger-io/rollup-plugin';
 
 const isProduction = process.env.NODE_ENV === 'production';
@@ -8,7 +9,16 @@ const apiKey = process.env.PUBLIC_HONEYBADGER_API_KEY;
 const revision = process.env.COMMIT_REF ?? 'development';
 
 export default defineConfig({
-	plugins: [tailwindcss(), sveltekit()],
+	plugins: [tailwindcss(), sveltekit({
+			alias: { $lib: 'src/lib' },
+			adapter: adapter({
+				fallback: 'index.html'
+			}),
+			prerender: {
+				handleUnseenRoutes: 'ignore'
+			}
+		})
+	],
 	build: {
 		sourcemap: isProduction ? 'hidden' : false,
 		rollupOptions: {
