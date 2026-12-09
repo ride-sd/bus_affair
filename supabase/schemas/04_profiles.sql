@@ -4,5 +4,6 @@ create table profiles (
   nickname text unique not null,
   approved boolean not null default false,
   is_admin boolean not null default false,
+  feature_flags jsonb not null default '{}'::jsonb,
   created_at timestamptz not null default now()
 );

@@ -49,7 +49,7 @@
 	}
 </script>
 
-<div class="card shadow-sm {encounter.syncStatus === 'failed' ? 'border border-error bg-base-200' : encounter.type === 'boarded' ? 'bg-primary/10' : 'bg-base-200'} {encounter.syncStatus === 'pending' ? 'opacity-60' : ''}">
+<div class="card shadow-sm {encounter.syncStatus === 'failed' ? 'border border-error bg-base-200' : encounter.type === 'boarded' ? 'border-l-8 border-primary bg-primary/40' : 'border-l-8 border-transparent bg-base-200'} {encounter.syncStatus === 'pending' ? 'opacity-60' : ''}">
 	<div class="card-body p-4">
 		{#if editing}
 			<div class="flex flex-col gap-3">

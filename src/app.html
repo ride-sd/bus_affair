@@ -11,12 +11,14 @@
 		<script>
 			(function () {
 				var t = localStorage.getItem('bus-affair-theme') || 'system';
-				var effective =
+				var variant = localStorage.getItem('bus-affair-theme-variant');
+				var base =
 					t === 'system'
 						? window.matchMedia('(prefers-color-scheme: dark)').matches
 							? 'dark'
 							: 'light'
 						: t;
+				var effective = variant ? (base === 'dark' ? variant + '-dark' : variant) : base;
 				document.documentElement.dataset.theme = effective;
 			})();
 		</script>
