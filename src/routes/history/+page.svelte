@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { EncounterType } from '$lib/models/types';
-	import EncounterList from '$lib/components/EncounterList.svelte';
-	import { encounterStore } from '$lib/stores/encounter-store.svelte';
+	import type { EncounterType } from '#lib/models/types.ts';
+	import EncounterList from '#lib/components/EncounterList.svelte';
+	import { encounterStore } from '#lib/stores/encounter-store.svelte.ts';
 
 	onMount(() => {
 		encounterStore.load();

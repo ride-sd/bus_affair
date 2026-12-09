@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { generateModelId, lookupBusModel, lookupFleetEntry, setFleetData } from './bus-lookup.svelte';
-import type { BusModel, FleetEntry } from '$lib/models/types';
+import type { BusModel, FleetEntry } from '#lib/models/types.ts';
 
 const testFleet: FleetEntry[] = [
 	{

@@ -1,6 +1,6 @@
 import type { User } from '@supabase/supabase-js';
-import { supabase } from '$lib/supabase';
-import type { FeatureFlags } from '$lib/feature-flags';
+import { supabase } from '#lib/supabase.ts';
+import type { FeatureFlags } from '#lib/feature-flags.ts';
 
 export interface Profile {
 	id: string;

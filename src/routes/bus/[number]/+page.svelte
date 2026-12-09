@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import type { EncounterType } from '$lib/models/types';
-	import { lookupFleetEntry } from '$lib/services/bus-lookup.svelte';
-	import { encounterStore } from '$lib/stores/encounter-store.svelte';
-	import EncounterList from '$lib/components/EncounterList.svelte';
-	import FleetEntryCard from '$lib/components/FleetEntryCard.svelte';
+	import type { EncounterType } from '#lib/models/types.ts';
+	import { lookupFleetEntry } from '#lib/services/bus-lookup.svelte.ts';
+	import { encounterStore } from '#lib/stores/encounter-store.svelte.ts';
+	import EncounterList from '#lib/components/EncounterList.svelte';
+	import FleetEntryCard from '#lib/components/FleetEntryCard.svelte';
 
 	const busNumber = $derived(Number(page.params.number));
 	const entry = $derived(lookupFleetEntry(busNumber, 'MTS'));

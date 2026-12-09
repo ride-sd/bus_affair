@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { encounterStore } from './encounter-store.svelte';
-import { createEncounterService } from '$lib/services/encounter-service';
-import type { Encounter, EncounterService } from '$lib/models/types';
+import { createEncounterService } from '#lib/services/encounter-service.ts';
+import type { Encounter, EncounterService } from '#lib/models/types.ts';
 
-vi.mock('$lib/services/encounter-service');
-vi.mock('$lib/services/bus-lookup.svelte', () => ({
+vi.mock('#lib/services/encounter-service.ts');
+vi.mock('#lib/services/bus-lookup.svelte.ts', () => ({
 	lookupBusModel: () => null
 }));
 

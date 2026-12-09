@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { lookupFleetEntry } from '$lib/services/bus-lookup.svelte';
-	import { authStore } from '$lib/stores/auth-store.svelte';
-	import FleetEntryCard from '$lib/components/FleetEntryCard.svelte';
+	import { lookupFleetEntry } from '#lib/services/bus-lookup.svelte.ts';
+	import { authStore } from '#lib/stores/auth-store.svelte.ts';
+	import FleetEntryCard from '#lib/components/FleetEntryCard.svelte';
 
 	let busNumber = $state<number | null>(null);
 	let entry = $derived(busNumber !== null ? lookupFleetEntry(busNumber, 'MTS') : null);

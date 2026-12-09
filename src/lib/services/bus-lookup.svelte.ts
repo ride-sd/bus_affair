@@ -1,4 +1,4 @@
-import type { BusModel, FleetEntry } from '$lib/models/types';
+import type { BusModel, FleetEntry } from '#lib/models/types.ts';
 
 let fleet: FleetEntry[] = $state([]);
 

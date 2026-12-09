@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { FleetEntry } from '$lib/models/types';
+	import type { FleetEntry } from '#lib/models/types.ts';
 
 	interface Props {
 		entry: FleetEntry;

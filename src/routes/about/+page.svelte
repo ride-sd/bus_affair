@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { encounterStore } from '$lib/stores/encounter-store.svelte';
-	import { supabase } from '$lib/supabase';
-	import { authStore } from '$lib/stores/auth-store.svelte';
-	import { themeStore } from '$lib/stores/theme-store.svelte';
-	import type { Encounter } from '$lib/models/types';
+	import { encounterStore } from '#lib/stores/encounter-store.svelte.ts';
+	import { supabase } from '#lib/supabase.ts';
+	import { authStore } from '#lib/stores/auth-store.svelte.ts';
+	import { themeStore } from '#lib/stores/theme-store.svelte.ts';
+	import type { Encounter } from '#lib/models/types.ts';
 
 	const LOCAL_STORAGE_KEY = 'bus-affair-trips';
 
