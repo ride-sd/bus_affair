@@ -22,7 +22,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@tailwindcss/vite": "^4.3.5",
 		"daisyui": "^5.8.3",
-		"jsdom": "^31.0.1",
+		"jsdom": "^31.3.0",
 		"svelte": "^5.56.2",
 		"svelte-check": "^4.7.9",
 		"tailwindcss": "^4.1.18",
