@@ -33,6 +33,6 @@
 	"dependencies": {
 		"@honeybadger-io/js": "^6.17.4",
 		"@honeybadger-io/rollup-plugin": "^5.11.1",
-		"@supabase/supabase-js": "^2.120.0"
+		"@supabase/supabase-js": "^2.120.1"
 	}
 }
